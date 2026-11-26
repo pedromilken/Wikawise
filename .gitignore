@@ -10,3 +10,12 @@ tools/gramatica/
 agentes/saida/
 tools/agentes/node_modules/
 resultado-*.zip
+provas-inep.zip
+agentes.zip
+fase2/
+transcricao-audio.txt
+pisa_pilot.py
+rodar_piloto.ps1
+verificar_v24.py
+inventario_v24.csv
+VERIFICACAO-V24.md
