@@ -50,6 +50,10 @@ python tools/build_data.py; python build.py; node tests.js
 
 O conferidor recusa itens sem `___`, sem 4 opções distintas ou com a resposta fora das opções.
 
+### Material das aulas 12 a 18 do Módulo 2
+
+`tools/fontes/aulas_m2_complemento.json` reúne o conteúdo das aulas 12 a 18 e das atividades das aulas 12, 14, 17 e 18, redistribuído pelo nível HSK 3.0 de cada estrutura: HSK 1 (还可以, 再), HSK 2 (最, 都……了, 送, 怎么走/往, 从……到, 希望, 准备) e HSK 3 (对……有帮助, 中间, 接, 打算). São 13 pontos explicados, 34 lacunas e 25 frases para montar, com vocabulário conferido até o nível. O texto da atividade 12 (carta da Camila) virou uma aba **Leitura** no Módulo 2, com 8 perguntas que entram na prática. Letras de músicas e exemplos políticos dos slides não foram reproduzidos.
+
 ## Rastreamento e jogo (herdados do DevWise/IAWise)
 
 - **Elo/Rasch pilota**: domínio por unidade, 60% libera a próxima, 85% domina. O nível seguinte abre quando 60% das unidades do nível atual chegam a 60%. **TRI 3PL, BKT, PFA e AFM** rodam como sombras e registram no log a previsão feita antes de cada resposta; o relatório compara Brier, AUC e acurácia.

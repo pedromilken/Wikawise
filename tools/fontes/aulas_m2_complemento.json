@@ -1,0 +1,689 @@
+{
+ "fonte": "Material complementar das aulas 12 a 18 do Módulo 2 (Mandarim Básico, HSK 2) e das atividades das aulas 12, 14, 17 e 18, redistribuído pelo nível HSK 3.0 de cada estrutura. Texto autoral; exemplos e exercícios inspirados nas aulas. Letras de músicas e exemplos políticos não são reproduzidos.",
+ "niveis": {
+  "1": {
+   "pontos": [
+    {
+     "t": "还可以 / 还好: razoável; ainda bem",
+     "e": "还可以 e 还好 avaliam algo como aceitável, nem ótimo nem ruim. No começo da frase, 还好 também quer dizer “ainda bem”.",
+     "zh": "这个菜还可以，不太贵。",
+     "pt": "Este prato é razoável e não é muito caro."
+    },
+    {
+     "t": "再 + verbo: de novo, mais um pouco",
+     "e": "再 vem antes do verbo e indica repetir ou continuar uma ação que ainda vai acontecer, como o “de novo” de um pedido.",
+     "zh": "我没听见，你再说一下。",
+     "pt": "Não ouvi, fale de novo."
+    }
+   ],
+   "itens": [
+    {
+     "s": "这个菜___可以，不太贵。",
+     "o": [
+      "还",
+      "再",
+      "太",
+      "没"
+     ],
+     "a": "还",
+     "ex": "还可以 = razoável. 再, 太 e 没 não se combinam com 可以 para avaliar algo."
+    },
+    {
+     "s": "我没听见，你___说一下。",
+     "o": [
+      "再",
+      "还",
+      "都",
+      "太"
+     ],
+     "a": "再",
+     "ex": "Pedir que a pessoa repita: 再 + verbo. 太 e 都 não indicam repetição."
+    },
+    {
+     "s": "这件衣服___漂亮！",
+     "o": [
+      "真",
+      "再",
+      "都",
+      "没"
+     ],
+     "a": "真",
+     "ex": "真 + adjetivo = “realmente”. 都 pede sujeito plural (这件 é uma peça só)."
+    },
+    {
+     "s": "今天有___冷，我不想去学校。",
+     "o": [
+      "点儿",
+      "一下",
+      "个",
+      "本"
+     ],
+     "a": "点儿",
+     "ex": "有点儿 + adjetivo = “um pouco” (estado não desejado). 一下 acompanha verbos, não adjetivos."
+    },
+    {
+     "s": "我们明天___去吧，今天太晚了。",
+     "o": [
+      "再",
+      "还",
+      "都",
+      "没"
+     ],
+     "a": "再",
+     "ex": "Adiar uma ação para depois: 再 + verbo (= “aí sim”, “de novo”)."
+    }
+   ],
+   "frases": [
+    {
+     "zh": "你再说一下。",
+     "pt": "Fale de novo."
+    },
+    {
+     "zh": "这个菜还可以。",
+     "pt": "Este prato é razoável."
+    },
+    {
+     "zh": "我们明天再去吧。",
+     "pt": "Vamos amanhã, então."
+    },
+    {
+     "zh": "这件衣服真漂亮。",
+     "pt": "Esta roupa é realmente bonita."
+    }
+   ]
+  },
+  "2": {
+   "pontos": [
+    {
+     "t": "最 + adjetivo / verbo: o mais",
+     "e": "最 marca o grau máximo dentro de um grupo. Com verbos de sentimento: 最喜欢 = “o que mais gosto”. Não se usa 最 numa comparação com 比.",
+     "zh": "我最喜欢踢足球。",
+     "pt": "O que eu mais gosto é de jogar futebol."
+    },
+    {
+     "t": "都……了: já (até)",
+     "e": "都……了 dá ênfase a que algo já passou do esperado, como o “já” de quem reclama: 都十点了 = “já são dez horas!”.",
+     "zh": "都十点了，他还没来。",
+     "pt": "Já são dez horas e ele ainda não chegou."
+    },
+    {
+     "t": "送: levar alguém e presentear",
+     "e": "Dar carona ou acompanhar: 送 + pessoa + 去 + lugar. Presentear: 送 + coisa + 给 + pessoa (ou 送给 + pessoa + coisa).",
+     "zh": "明天我送你去机场。",
+     "pt": "Amanhã eu te levo ao aeroporto."
+    },
+    {
+     "t": "怎么走 e 往 + direção + 走: pedir e dar o caminho",
+     "e": "Lugar + 怎么走？ pergunta o caminho. Para responder, 往 + direção (前 / 右 / 左) + 走.",
+     "zh": "请问，去医院怎么走？",
+     "pt": "Com licença, como chego ao hospital?"
+    },
+    {
+     "t": "从 A 到 B 要多长时间: quanto tempo leva",
+     "e": "从 marca o ponto de partida e 到 o de chegada. 要 + tempo diz quanto leva.",
+     "zh": "从学校到家要多长时间？",
+     "pt": "Quanto tempo leva da escola até em casa?"
+    },
+    {
+     "t": "希望 + frase: esperar que",
+     "e": "希望 introduz um desejo sobre o futuro, como o “tomara que” do português.",
+     "zh": "我希望明天不下雨。",
+     "pt": "Espero que amanhã não chova."
+    },
+    {
+     "t": "准备: preparar(-se) e pretender",
+     "e": "准备 + coisa = preparar algo; 准备 + verbo = pretender fazer. 准备好了吗？ = “Está pronto?”.",
+     "zh": "明天考试，我要准备一下。",
+     "pt": "Amanhã tem prova, preciso me preparar."
+    }
+   ],
+   "itens": [
+    {
+     "s": "这是我___喜欢的书。",
+     "o": [
+      "最",
+      "比",
+      "得",
+      "过"
+     ],
+     "a": "最",
+     "ex": "O que mais gosto: 最 + verbo de sentimento. 比 pede um segundo termo de comparação."
+    },
+    {
+     "s": "在我们班，他跑得___快，是第一名。",
+     "o": [
+      "最",
+      "比",
+      "还是",
+      "别"
+     ],
+     "a": "最",
+     "ex": "第一名 indica o grau máximo do grupo: 最. 比 precisaria de outro termo (他比我快)."
+    },
+    {
+     "s": "___十点了，他还没起床！",
+     "o": [
+      "都",
+      "最",
+      "别",
+      "往"
+     ],
+     "a": "都",
+     "ex": "都……了 enfatiza que já passou do esperado."
+    },
+    {
+     "s": "我___等你半个小时了！",
+     "o": [
+      "都",
+      "最",
+      "别",
+      "往"
+     ],
+     "a": "都",
+     "ex": "都……了 com duração: “já estou esperando há meia hora!”."
+    },
+    {
+     "s": "明天我送你___机场。",
+     "o": [
+      "去",
+      "给",
+      "从",
+      "往"
+     ],
+     "a": "去",
+     "ex": "Levar alguém a um lugar: 送 + pessoa + 去 + lugar."
+    },
+    {
+     "s": "我想送一块手表___你。",
+     "o": [
+      "给",
+      "去",
+      "往",
+      "从"
+     ],
+     "a": "给",
+     "ex": "Presentear: 送 + coisa + 给 + pessoa."
+    },
+    {
+     "s": "请问，去医院怎么___？",
+     "o": [
+      "走",
+      "送",
+      "告诉",
+      "希望"
+     ],
+     "a": "走",
+     "ex": "Perguntar o caminho: lugar + 怎么走？"
+    },
+    {
+     "s": "你___右走，医院就在那儿。",
+     "o": [
+      "往",
+      "对",
+      "给",
+      "跟"
+     ],
+     "a": "往",
+     "ex": "Direção do movimento: 往 + direção + 走."
+    },
+    {
+     "s": "___学校到家要多长时间？",
+     "o": [
+      "从",
+      "往",
+      "给",
+      "对"
+     ],
+     "a": "从",
+     "ex": "Ponto de partida: 从 A 到 B."
+    },
+    {
+     "s": "我___明天不下雨。",
+     "o": [
+      "希望",
+      "告诉",
+      "送",
+      "准备"
+     ],
+     "a": "希望",
+     "ex": "Desejo sobre o futuro: 希望 + frase."
+    },
+    {
+     "s": "明天考试，我要___一下。",
+     "o": [
+      "准备",
+      "希望",
+      "告诉",
+      "送"
+     ],
+     "a": "准备",
+     "ex": "准备一下 = preparar-se. 希望 e 送 não se usam sozinhos com 一下."
+    },
+    {
+     "s": "你明天来，我再___你怎么去。",
+     "o": [
+      "告诉",
+      "希望",
+      "准备",
+      "送"
+     ],
+     "a": "告诉",
+     "ex": "Contar algo a alguém: 告诉 + pessoa + informação."
+    },
+    {
+     "s": "我吃___中国菜，很好吃。",
+     "o": [
+      "过",
+      "得",
+      "最",
+      "往"
+     ],
+     "a": "过",
+     "ex": "Experiência no passado: verbo + 过."
+    },
+    {
+     "s": "他汉字写___非常漂亮。",
+     "o": [
+      "得",
+      "的",
+      "过",
+      "最"
+     ],
+     "a": "得",
+     "ex": "Avaliar como a ação é feita: verbo + 得 + descrição. 的 liga substantivos, não verbo e descrição."
+    },
+    {
+     "s": "电影快开始___，你在哪儿？",
+     "o": [
+      "了",
+      "过",
+      "着",
+      "得"
+     ],
+     "a": "了",
+     "ex": "Algo prestes a acontecer: 快 + verbo + 了."
+    },
+    {
+     "s": "虽然这个手机很贵，___我很喜欢。",
+     "o": [
+      "但是",
+      "所以",
+      "因为",
+      "还是"
+     ],
+     "a": "但是",
+     "ex": "虽然 introduz o fato e 但是 o contraste."
+    },
+    {
+     "s": "他比我___三岁。",
+     "o": [
+      "大",
+      "最",
+      "都",
+      "太"
+     ],
+     "a": "大",
+     "ex": "A 比 B + adjetivo + diferença: 大三岁 = três anos mais velho."
+    },
+    {
+     "s": "请进。你找我有什么___？",
+     "o": [
+      "事情",
+      "时间",
+      "希望",
+      "手表"
+     ],
+     "a": "事情",
+     "ex": "有什么事情？ = “o que deseja?”, “qual é o assunto?”."
+    },
+    {
+     "s": "你今天身体怎么样？——今天___昨天好。",
+     "o": [
+      "比",
+      "往",
+      "对",
+      "给"
+     ],
+     "a": "比",
+     "ex": "Comparação entre dois momentos: A 比 B + adjetivo."
+    }
+   ],
+   "frases": [
+    {
+     "zh": "我最喜欢踢足球。",
+     "pt": "O que mais gosto é de jogar futebol."
+    },
+    {
+     "zh": "都十点了，他还没来。",
+     "pt": "Já são dez horas e ele não chegou."
+    },
+    {
+     "zh": "明天我送你去机场。",
+     "pt": "Amanhã eu te levo ao aeroporto."
+    },
+    {
+     "zh": "我想送一块手表给你。",
+     "pt": "Quero te dar um relógio."
+    },
+    {
+     "zh": "请问，去医院怎么走？",
+     "pt": "Com licença, como chego ao hospital?"
+    },
+    {
+     "zh": "从学校到家要多长时间？",
+     "pt": "Quanto tempo leva da escola até em casa?"
+    },
+    {
+     "zh": "我希望明天不下雨。",
+     "pt": "Espero que amanhã não chova."
+    },
+    {
+     "zh": "我吃过中国菜。",
+     "pt": "Já comi comida chinesa."
+    },
+    {
+     "zh": "电影快开始了。",
+     "pt": "O filme está quase começando."
+    },
+    {
+     "zh": "他比我大三岁。",
+     "pt": "Ele é três anos mais velho que eu."
+    },
+    {
+     "zh": "虽然我喜欢踢足球，但是我踢得不太好。",
+     "pt": "Embora eu goste de jogar futebol, não jogo muito bem."
+    },
+    {
+     "zh": "请等我一下。",
+     "pt": "Espere um pouco por mim, por favor."
+    },
+    {
+     "zh": "弟弟吃完饭了。",
+     "pt": "Meu irmão mais novo terminou de comer."
+    }
+   ]
+  },
+  "3": {
+   "pontos": [
+    {
+     "t": "对……有帮助: ser útil para",
+     "e": "对 + alvo + 有帮助 diz a quem ou a quê algo ajuda. 帮助 aqui é substantivo (ajuda); 帮忙 não entra nessa estrutura.",
+     "zh": "运动对身体有帮助。",
+     "pt": "Fazer exercício faz bem ao corpo."
+    },
+    {
+     "t": "A 和 B 的中间: entre A e B",
+     "e": "中间 é o meio. A 和 B 的中间 + 有 + coisa descreve o que fica entre dois lugares ou objetos.",
+     "zh": "银行和医院的中间有一个饭店。",
+     "pt": "Entre o banco e o hospital há um restaurante."
+    },
+    {
+     "t": "接: buscar alguém e atender o telefone",
+     "e": "接 + pessoa = ir buscar (o oposto de 送, levar). 接电话 = atender o telefone.",
+     "zh": "你几点到？我去机场接你。",
+     "pt": "A que horas você chega? Vou te buscar no aeroporto."
+    },
+    {
+     "t": "打算: planejar, pretender",
+     "e": "打算 + verbo = ter o plano de fazer algo. Próximo de 准备, mas fala mais do plano do que da preparação.",
+     "zh": "周末你打算做什么？",
+     "pt": "O que você pretende fazer no fim de semana?"
+    }
+   ],
+   "itens": [
+    {
+     "s": "运动___身体有帮助。",
+     "o": [
+      "对",
+      "给",
+      "往",
+      "从"
+     ],
+     "a": "对",
+     "ex": "A quem algo é útil: 对 + alvo + 有帮助."
+    },
+    {
+     "s": "看中国电影对学汉语有___。",
+     "o": [
+      "帮助",
+      "帮忙",
+      "接",
+      "季节"
+     ],
+     "a": "帮助",
+     "ex": "有帮助 = ser útil. 帮忙 é verbo separável e não vira substantivo depois de 有."
+    },
+    {
+     "s": "银行和医院的___有一个饭店。",
+     "o": [
+      "中间",
+      "打算",
+      "帮助",
+      "季节"
+     ],
+     "a": "中间",
+     "ex": "Posição entre dois lugares: A 和 B 的中间."
+    },
+    {
+     "s": "我在开车，你帮我___一下电话。",
+     "o": [
+      "接",
+      "送",
+      "穿",
+      "进"
+     ],
+     "a": "接",
+     "ex": "Atender o telefone: 接电话."
+    },
+    {
+     "s": "这个门打___开，你可以帮我吗？",
+     "o": [
+      "不",
+      "没",
+      "得",
+      "过"
+     ],
+     "a": "不",
+     "ex": "Não conseguir abrir: 打不开 (complemento de possibilidade). 打得开 contradiz o pedido de ajuda."
+    },
+    {
+     "s": "我在找我的手机，可是找不___。",
+     "o": [
+      "到",
+      "完",
+      "过",
+      "着"
+     ],
+     "a": "到",
+     "ex": "Procurar e não encontrar: 找不到."
+    },
+    {
+     "s": "我最喜欢的___是春天。",
+     "o": [
+      "季节",
+      "天气",
+      "时间",
+      "事情"
+     ],
+     "a": "季节",
+     "ex": "春天 é uma estação do ano: 季节."
+    },
+    {
+     "s": "周末你___做什么？",
+     "o": [
+      "打算",
+      "接",
+      "帮助",
+      "欢迎"
+     ],
+     "a": "打算",
+     "ex": "Plano para o futuro: 打算 + verbo."
+    },
+    {
+     "s": "这个手机比那个___贵。",
+     "o": [
+      "更",
+      "最",
+      "非常",
+      "太"
+     ],
+     "a": "更",
+     "ex": "Com 比 só cabe 更 ou 还; 最, 非常 e 太 não entram na comparação."
+    },
+    {
+     "s": "___回来！我们都很想你。",
+     "o": [
+      "欢迎",
+      "帮助",
+      "打算",
+      "季节"
+     ],
+     "a": "欢迎",
+     "ex": "欢迎回来 = bem-vindo de volta."
+    }
+   ],
+   "frases": [
+    {
+     "zh": "运动对身体有帮助。",
+     "pt": "Fazer exercício faz bem ao corpo."
+    },
+    {
+     "zh": "银行和医院的中间有一个饭店。",
+     "pt": "Entre o banco e o hospital há um restaurante."
+    },
+    {
+     "zh": "我去机场接你。",
+     "pt": "Vou te buscar no aeroporto."
+    },
+    {
+     "zh": "这个门打不开。",
+     "pt": "Esta porta não abre."
+    },
+    {
+     "zh": "我找不到我的手机。",
+     "pt": "Não encontro meu celular."
+    },
+    {
+     "zh": "我最喜欢的季节是春天。",
+     "pt": "Minha estação preferida é a primavera."
+    },
+    {
+     "zh": "我比你更喜欢运动。",
+     "pt": "Gosto mais de esporte do que você."
+    },
+    {
+     "zh": "欢迎你来我家！",
+     "pt": "Seja bem-vindo à minha casa!"
+    }
+   ]
+  }
+ },
+ "leituras": [
+  {
+   "lv": 2,
+   "t": "你好，我的新朋友！",
+   "pt": "Atividade da aula 12: carta de apresentação da Camila.",
+   "linhas": [
+    "你好，我叫Camila，我是巴西人，今年二十一岁！",
+    "我是大学生，我在USP读书，我也是音乐人，我很喜欢唱歌和跳舞。",
+    "我的家有四口人，爸爸，妈妈，姐姐和我，我们也有一只小狗。",
+    "因为我明年会去中国，所以我是去年开始学中文的。",
+    "在中国，我想去上海、北京和西安，这些城市非常漂亮，也很好玩儿。",
+    "我也知道北京离长城很近，故宫也在北京。",
+    "现在，我会说五个语言，葡萄牙语，西班牙语，法语，英语和一点儿中文。",
+    "我每天早上八点上课，所以我六点半起床，七点吃早饭。",
+    "我和一个同学一起住在大学里，我们两个每天七点半骑自行车去上课。",
+    "上课的时候我也帮助同学们做作业，因为我知道每个人都需要帮助学习。",
+    "我大学前面有一个很好的饭店，所以我们下课的时候都在那儿吃午饭。",
+    "虽然我不太喜欢喝果汁，但是他们的芒果汁太好喝了，也不贵，六块一杯！",
+    "我回家学习中文和做作业，晚上我和家人一起吃晚饭，十点半睡觉。",
+    "每个星期六我和姐姐一起运动，有空的时候我也喜欢玩手机，看书和看韩剧。",
+    "下个星期五是节日，所以我和同学们都要去一个中国饭店吃饭。",
+    "晚上我们也会去商店买一些衣服，下个星期会下大雪，所以我们需要买新的大衣，裤子和鞋子。",
+    "朋友，我很高兴认识你！下个星期五你忙不忙？你也有空和我们一起去吃饭吗？请给我打电话！"
+   ],
+   "q": [
+    {
+     "q": "Camila今年几岁？",
+     "o": [
+      "二十一岁",
+      "二十岁",
+      "十二岁",
+      "二十二岁"
+     ],
+     "ans": "二十一岁"
+    },
+    {
+     "q": "她的家有几口人？",
+     "o": [
+      "四口人",
+      "三口人",
+      "五口人",
+      "六口人"
+     ],
+     "ans": "四口人"
+    },
+    {
+     "q": "她会说几个语言？",
+     "o": [
+      "五个",
+      "四个",
+      "三个",
+      "六个"
+     ],
+     "ans": "五个"
+    },
+    {
+     "q": "她是什么时候开始学中文的？",
+     "o": [
+      "去年",
+      "今年",
+      "明年",
+      "上个月"
+     ],
+     "ans": "去年"
+    },
+    {
+     "q": "她每天几点起床？",
+     "o": [
+      "六点半",
+      "七点",
+      "八点",
+      "七点半"
+     ],
+     "ans": "六点半"
+    },
+    {
+     "q": "她和同学每天怎么去上课？",
+     "o": [
+      "骑自行车",
+      "坐地铁",
+      "走路",
+      "坐出租车"
+     ],
+     "ans": "骑自行车"
+    },
+    {
+     "q": "下个星期五她和同学们要去哪儿？",
+     "o": [
+      "中国饭店",
+      "商店",
+      "北京",
+      "医院"
+     ],
+     "ans": "中国饭店"
+    },
+    {
+     "q": "为什么他们需要买新的大衣？",
+     "o": [
+      "因为下个星期会下大雪",
+      "因为下个星期五是节日",
+      "因为衣服很便宜",
+      "因为她明年会去中国"
+     ],
+     "ans": "因为下个星期会下大雪"
+    }
+   ]
+  }
+ ]
+}

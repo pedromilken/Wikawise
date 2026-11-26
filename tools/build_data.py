@@ -245,6 +245,27 @@ if GPT.exists():
             GSENT.append({"id": f"s{lv}n{i:03d}", "lv": lv, "zh": f["zh"], "pt": f["pt"], "t": toks(f["zh"]), "py": py_text(f["zh"])})
 
 
+# material complementar das aulas 12 a 18 do Módulo 2 e das atividades, por nível HSK 3.0 (fontes/aulas_m2_complemento.json)
+READINGS = []
+AUL = F / "aulas_m2_complemento.json"
+if AUL.exists():
+    A = json.load(open(AUL, encoding="utf-8"))
+    for lvs, blk in A.get("niveis", {}).items():
+        lv = int(lvs)
+        for p in blk.get("pontos", []):
+            GRAM_L[lv].append({"t": p["t"], "e": p["e"], "zh": p["zh"], "py": py_text(p["zh"]), "pt": p["pt"], "aula": 0})
+        for i, g in enumerate(blk.get("itens", [])):
+            full = g["s"].split("(")[0].replace("___", g["a"]).strip()
+            if "——" in full: full = full.split("——")[-1]
+            GITEMS.append({"id": f"g{lv}a{i:03d}", "lv": lv, "s": g["s"], "o": g["o"], "a": g["a"], "ex": g["ex"], "full": full, "py": py_text(full)})
+        for i, f in enumerate(blk.get("frases", [])):
+            GSENT.append({"id": f"s{lv}a{i:03d}", "lv": lv, "zh": f["zh"], "pt": f["pt"], "t": toks(f["zh"]), "py": py_text(f["zh"])})
+    for k, r in enumerate(A.get("leituras", [])):
+        READINGS.append({"id": f"r{r['lv']}a{k:02d}", "lv": r["lv"], "t": r["t"], "pt": r.get("pt", ""),
+                         "lines": [{"sp": "", "zh": z, "py": py_text(z)} for z in r["linhas"]],
+                         "q": [{"q": q["q"], "o": q["o"], "ans": q["ans"], "py": {x: py_text(x) for x in q["o"]}} for q in r["q"]]})
+
+
 # programa de gramática em tabela (extraído do PDF pelas colunas: 类别, 类别名称, 细目, 语法内容) + nomes das categorias em português
 TAB = json.load(open(F / "gramatica_tabela.json", encoding="utf-8"))
 TERMOS = json.load(open(F / "gramatica_termos_pt.json", encoding="utf-8"))
@@ -265,7 +286,7 @@ GTERM = {x: termo(x) for rows_ in GTAB.values() for r in rows_ for x in r[:3] if
 
 
 # pinyin por caractere, para mostrar pinyin sob qualquer caractere da interface
-_txt = json.dumps([words, GRAM, GTAB, GRAM_L, GITEMS, GSENT, CURSO], ensure_ascii=False)
+_txt = json.dumps([words, GRAM, GTAB, GRAM_L, GITEMS, GSENT, CURSO, READINGS], ensure_ascii=False)
 PYC = {}
 for ch in sorted(set(re.findall(r"[\u4e00-\u9fff]", _txt))):
     PYC[ch] = PARTICLE.get(ch) or pinyin(ch, style=Style.TONE)[0][0]
@@ -278,6 +299,7 @@ DATA = {
     "grammarTerms": GTERM,
     "pyc": PYC,
     "grammarPT": GRAM_L,
+    "readings": READINGS,
     "gItems": GITEMS,
     "gSent": GSENT,
     "course": CURSO,

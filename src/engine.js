@@ -71,6 +71,7 @@ const ENGINE = (() => {
     const skill = "g" + lv, out = [];
     DATA.gItems.filter(g => g.lv === lv).forEach(g => out.push({ id: `${skill}:${g.id}`, skill, lv, type: "gap", dim: "grammar", d: 2, c: .25, g }));
     DATA.gSent.filter(s => s.lv === lv).forEach(s => out.push({ id: `${skill}:${s.id}`, skill, lv, type: "order", dim: "grammar", d: 3, c: .05, s }));
+    (DATA.readings || []).filter(r => r.lv === lv).forEach(r => r.q.forEach((q, qi) => out.push({ id: `${skill}:${r.id}.${qi}`, skill, lv, type: "rq", dim: "read", d: 2, c: .25, q, rd: r })));
     return out;
   }
   const COURSE_LV = n => n >= 9 ? 2 : 1;

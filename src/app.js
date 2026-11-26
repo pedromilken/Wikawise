@@ -26,6 +26,7 @@ function zh(text, force) {
   const on = force === undefined ? S.py : force;
   for (const tk of E.pyTokens(text)) {
     if (tk.p && on) { const r = document.createElement("ruby"); r.append(tk.t); const rt = document.createElement("rt"); rt.textContent = tk.p; r.append(rt); n.append(r); }
+    else if (/[\u4e00-\u9fff]/.test(tk.t)) n.append(el("span", { "data-nopy": "" }, tk.t));  /* sem pinyin conhecido: marca para não reprocessar */
     else n.append(tk.t);
   }
   return n;
@@ -187,7 +188,7 @@ function pSkill(m) {
   const s = ROUTE.arg, kind = s[0], lv = kind === "h" ? +s[1] : kind === "g" ? +s.slice(1) : E.COURSE_LV(+s.slice(1));
   const open = E.skillOpen(S, s, M);
   const items = E.itemsFor(s, CAPS);
-  const tabs = kind === "h" ? ["practice", "wordsH", "support"] : kind === "g" ? ["theory"].concat(items.length ? ["practice"] : [], ["vocabMod", "chars", "official", "support"]) : ["theory", "practice"].concat(DATA.course.read.some(r => r.a === +s.slice(1)) ? ["reading"] : []).concat(["vocab"]);
+  const tabs = kind === "h" ? ["practice", "wordsH", "support"] : kind === "g" ? ["theory"].concat(items.length ? ["practice"] : [], (DATA.readings || []).some(r => r.lv === lv) ? ["reading"] : [], ["vocabMod", "chars", "official", "support"]) : ["theory", "practice"].concat(DATA.course.read.some(r => r.a === +s.slice(1)) ? ["reading"] : []).concat(["vocab"]);
   if (!TAB[s] || !tabs.includes(TAB[s])) TAB[s] = kind === "h" ? (open ? "practice" : "wordsH") : tabs[0];
   const title = kind === "c" ? (+s.slice(1) >= 13 ? "" : t("lessonOf", { n: +s.slice(1) }) + " — ") + DATA.course.lessons.find(l => l.n === +s.slice(1)).t : skillName(s);
   m.append(el("div", { class: "row between" }, el("button", { class: "btn ghost small", onclick: () => go(kind === "g" || kind === "c" ? "arsenal" : "map", kind === "h" ? lv : null) }, "← " + t("back")),
@@ -208,7 +209,7 @@ function pSkill(m) {
   else if (tab === "vocabMod") vocabModule(box, lv);
   else if (tab === "chars") charsTab(box, lv);
   else if (tab === "courseM2") courseList(box);
-  else if (tab === "reading") courseReading(box, +s.slice(1));
+  else if (tab === "reading") kind === "g" ? moduleReading(box, lv) : courseReading(box, +s.slice(1));
   else if (tab === "vocab") wordsTab(box, DATA.course.vocab.filter(v => v.a === +s.slice(1)).map(v => v.zh), DATA.course.vocab.filter(v => v.a === +s.slice(1)));
 }
 
@@ -246,6 +247,15 @@ function courseTheory(box, n) {
   (DATA.course.theory[n] || []).forEach(r => box.append(el("div", { class: "rule" }, el("div", {}, el("b", {}, zh(r.s)), el("p", { class: "muted" }, zh(r.u)), el("p", { class: "ex" }, el("span", { class: "hz" }, r.zh), el("span", { class: "py pyo" }, r.py), el("span", {}, r.pt))), sayBtn(r.zh))));
   if (DATA.course.notes[n]) box.append(el("p", { class: "note" }, DATA.course.notes[n]));
 }
+function moduleReading(box, lv) {
+  (DATA.readings || []).filter(r => r.lv === lv).forEach(r => {
+    box.append(el("h3", {}, r.t), r.pt ? el("p", { class: "muted small" }, r.pt) : null,
+      el("div", { class: "row" }, el("button", { class: "btn ghost small", disabled: !CAPS.voice, onclick: () => { let i = 0; const go2 = () => { if (i < r.lines.length) say(r.lines[i++].zh, go2); }; go2(); } }, "▶ " + t("playText"))),
+      el("div", { class: "texto" }, r.lines.map(l => el("p", {}, el("span", { class: "hz" }, l.zh), " ", sayBtnInline(l.zh)))),
+      el("p", { class: "muted small" }, t("readingQ")));
+  });
+}
+const sayBtnInline = text => el("button", { class: "say mini", type: "button", disabled: !CAPS.voice, "aria-label": "▶", onclick: () => say(text), html: ICON_SAY });
 function courseReading(box, n) {
   DATA.course.read.filter(r => r.a === n).forEach(r => {
     box.append(el("h3", {}, r.t), el("div", { class: "row" }, el("button", { class: "btn ghost small", disabled: !CAPS.voice, onclick: () => { let i = 0; const go2 = () => { if (i < r.lines.length) say(r.lines[i++].zh, go2); }; go2(); } }, "▶ " + (S.lang === "pt" ? "Ouvir o diálogo" : "Play dialogue"))),
@@ -299,7 +309,7 @@ function practice(box, s, items) {
   else if (it.type === "translate") mc(el("div", { class: "prompt center big-gloss" }, E.gloss(w, S.lang)), opts.map(o => ({ ...o, py: null })));
   else if (it.type === "listen") { mc(el("div", { class: "prompt center" }, el("button", { class: "btn act", onclick: () => say(w.z) }, "▶ " + t("playAgain"))), opts.map(o => ({ ...o, py: null }))); if (!CUR.played) { CUR.played = true; setTimeout(() => say(w.z), 300); } }
   else if (it.type === "gap") mc(el("div", { class: "prompt" }, el("span", { class: "hz" }, zh(it.g.s))), opts);
-  else if (it.type === "rq") { const r = DATA.course.read[it.r]; card.append(el("details", { class: "ctx" }, el("summary", {}, r.t), el("ol", { class: "dlg" }, r.lines.map(l => el("li", {}, el("span", { class: "sp " + l.sp }, l.sp), el("div", {}, el("span", { class: "hz" }, l.zh), el("div", { class: "py pyo" }, l.py))))))); mc(el("div", { class: "prompt" }, zh(it.q.q)), opts); }
+  else if (it.type === "rq") { const r = it.rd || DATA.course.read[it.r]; card.append(el("details", { class: "ctx" }, el("summary", {}, r.t), el("ol", { class: "dlg" }, r.lines.map(l => el("li", {}, el("span", { class: "sp " + l.sp }, l.sp), el("div", {}, el("span", { class: "hz" }, l.zh), el("div", { class: "py pyo" }, l.py))))))); mc(el("div", { class: "prompt" }, zh(it.q.q)), opts); }
   else if (it.type === "order") orderBody(card, it, finish);
   else if (it.type === "speak") speakBody(card, it, w, finish);
   else if (it.type === "write") writeBody(card, it, w, opts, finish, mc);
